@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Level Atual</title>
+  <link rel="stylesheet" href="../CSS/ESTILO.CSS">
+</head>
+<body>
+  <header class="topo" id="topo">
+    <a class="marca" href="../INDEX.HTML" aria-label="Level Atual">
+      <span class="marca-icone">LA</span>
+      <span>Level Atual</span>
+    </a>
+
+    <nav class="menu" aria-label="Menu principal">
+      <a href="../INDEX.HTML#destaques">Destaques</a>
+      <a href="../INDEX.HTML#catalogo">Catalogo</a>
+      <a href="../INDEX.HTML#noticias">Noticias</a>
+      <a href="CONTATOS.HTML">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero contato-hero">
+      <div class="hero-conteudo">
+        <p class="etiqueta">Fale conosco</p>
+        <h1>Envie sugestoes de jogos para entrar no catalogo.</h1>
+        <p>
+          Use esta pagina como base para receber mensagens, ideias de conteudo
+          ou pedidos de analise de games.
+        </p>
+      </div>
+
+      <form class="form-contato" action="#" method="post">
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" type="text" placeholder="Seu nome">
+
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" placeholder="voce@email.com">
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="6" placeholder="Qual jogo voce quer ver no site?"></textarea>
+
+        <button class="botao primario" type="submit">Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Level Atual - contato do site.</p>
+    <a href="../INDEX.HTML">Voltar para o inicio</a>
+  </footer>
+</body>
+</html>
