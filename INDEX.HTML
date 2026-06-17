@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Level Atual | Jogos da atualidade</title>
+  <link rel="stylesheet" href="CSS/ESTILO.CSS">
+  <script src="JAVA SCRIPTS/FILTROS.JS" defer></script>
+</head>
+<body>
+  <header class="topo" id="topo">
+    <a class="marca" href="INDEX.HTML" aria-label="Level Atual">
+      <span class="marca-icone">LA</span>
+      <span>Level Atual</span>
+    </a>
+
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#destaques">Destaques</a>
+      <a href="#catalogo">Catalogo</a>
+      <a href="#noticias">Noticias</a>
+      <a href="PÁGINAS/CONTATOS.HTML">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-conteudo">
+        <p class="etiqueta">Jogos em alta agora</p>
+        <h1>Descubra os games que movimentam consoles, PC e mobile.</h1>
+        <p>
+          Um site simples para acompanhar lancamentos, sucessos recentes,
+          estilos de jogo e plataformas em destaque.
+        </p>
+        <div class="acoes">
+          <a class="botao primario" href="#catalogo">Ver jogos</a>
+          <a class="botao secundario" href="#noticias">Ultimas novidades</a>
+        </div>
+      </div>
+
+      <div class="hero-painel" aria-label="Controle futurista de jogos">
+        <div class="controle">
+          <span class="direcional"></span>
+          <span class="botao-controle b1"></span>
+          <span class="botao-controle b2"></span>
+          <span class="botao-controle b3"></span>
+          <span class="botao-controle b4"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" id="destaques">
+      <div class="titulo-secao">
+        <p class="etiqueta">Selecao rapida</p>
+        <h2>Destaques da geracao atual</h2>
+      </div>
+
+      <div class="grade-destaques">
+        <article class="destaque grande">
+          <div>
+            <span class="tag">RPG</span>
+            <h3>Clair Obscur: Expedition 33</h3>
+            <p>Uma aventura cinematografica com combate por turnos moderno e direcao artistica marcante.</p>
+          </div>
+        </article>
+
+        <article class="destaque neon">
+          <span class="tag">Cooperativo</span>
+          <h3>Helldivers 2</h3>
+          <p>Missoes online intensas, humor militar e caos coordenado em equipe.</p>
+        </article>
+
+        <article class="destaque fogo">
+          <span class="tag">Acao</span>
+          <h3>Monster Hunter Wilds</h3>
+          <p>Cacas gigantes, biomas vivos e foco em exploracao de nova geracao.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao catalogo" id="catalogo">
+      <div class="titulo-secao">
+        <p class="etiqueta">Catalogo</p>
+        <h2>Escolha por estilo ou plataforma</h2>
+      </div>
+
+      <div class="filtros" aria-label="Filtros de jogos">
+        <button class="filtro ativo" type="button" data-filtro="todos">Todos</button>
+        <button class="filtro" type="button" data-filtro="pc">PC</button>
+        <button class="filtro" type="button" data-filtro="console">Console</button>
+        <button class="filtro" type="button" data-filtro="mobile">Mobile</button>
+        <button class="filtro" type="button" data-filtro="online">Online</button>
+      </div>
+
+      <div class="grade-jogos">
+        <article class="card-jogo" data-categorias="pc console rpg">
+          <div class="capa capa-roxa">CO</div>
+          <div class="card-corpo">
+            <span class="tag">PC / Console</span>
+            <h3>Clair Obscur: Expedition 33</h3>
+            <p>RPG narrativo para quem gosta de historia forte e batalhas estrategicas.</p>
+          </div>
+        </article>
+
+        <article class="card-jogo" data-categorias="pc console online">
+          <div class="capa capa-verde">HD</div>
+          <div class="card-corpo">
+            <span class="tag">Online</span>
+            <h3>Helldivers 2</h3>
+            <p>Cooperacao, objetivos dinamicos e partidas imprevisiveis com amigos.</p>
+          </div>
+        </article>
+
+        <article class="card-jogo" data-categorias="pc console acao">
+          <div class="capa capa-laranja">MH</div>
+          <div class="card-corpo">
+            <span class="tag">Acao</span>
+            <h3>Monster Hunter Wilds</h3>
+            <p>Combates contra criaturas enormes e progressao baseada em equipamentos.</p>
+          </div>
+        </article>
+
+        <article class="card-jogo" data-categorias="pc console aventura">
+          <div class="capa capa-azul">DS</div>
+          <div class="card-corpo">
+            <span class="tag">Aventura</span>
+            <h3>Death Stranding 2</h3>
+            <p>Viagem cinematografica com exploracao, entrega e conexoes entre jogadores.</p>
+          </div>
+        </article>
+
+        <article class="card-jogo" data-categorias="mobile online rpg">
+          <div class="capa capa-ciano">WW</div>
+          <div class="card-corpo">
+            <span class="tag">Mobile / PC</span>
+            <h3>Wuthering Waves</h3>
+            <p>RPG de mundo aberto com combate veloz, colecao de personagens e eventos.</p>
+          </div>
+        </article>
+
+        <article class="card-jogo" data-categorias="pc console online">
+          <div class="capa capa-vermelha">BF</div>
+          <div class="card-corpo">
+            <span class="tag">FPS</span>
+            <h3>Battlefield 6</h3>
+            <p>Tiro em larga escala, veiculos e mapas feitos para disputas intensas.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao noticias" id="noticias">
+      <div class="titulo-secao">
+        <p class="etiqueta">Radar</p>
+        <h2>O que acompanhar</h2>
+      </div>
+
+      <div class="lista-noticias">
+        <article>
+          <span>01</span>
+          <h3>RPGs modernos seguem fortes</h3>
+          <p>Historias ambiciosas, direcao de arte autoral e sistemas de combate hibridos chamam atencao.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Cooperativo continua em alta</h3>
+          <p>Jogos online com progresso compartilhado mantem comunidades ativas por mais tempo.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Mobile e PC cada vez mais conectados</h3>
+          <p>Mais titulos apostam em crossplay, eventos sazonais e contas compartilhadas.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Level Atual - site basico de jogos criado em HTML, CSS e JavaScript.</p>
+    <a href="#topo">Voltar ao topo</a>
+  </footer>
+</body>
+</html>
